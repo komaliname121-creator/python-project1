@@ -8,7 +8,7 @@ app = Flask(__name__)
 log = logging.getLogger('werkzeug')
 log.setLevel(logging.ERROR)
 
-VERSION = os.getenv("VERSION", "2.0.0")
+VERSION = os.getenv("VERSION", "3.0.0")
 
 @app.route("/")
 def home():
