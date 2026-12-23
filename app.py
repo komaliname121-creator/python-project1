@@ -1,18 +1,20 @@
 
 from flask import Flask
+import logging
+import os
 
 app = Flask(__name__)
 
-# Disable Flask request logs
-import logging
 log = logging.getLogger('werkzeug')
 log.setLevel(logging.ERROR)
 
+VERSION = os.getenv("VERSION", "2.0.0")
+
 @app.route("/")
 def home():
-    return """
+    return f"""
     <h1>HELLO PYTHON</h1>
-    <h1>2.0.0</h1>
+    <h1>Version: {VERSION}</h1>
     """
 
 if __name__ == "__main__":
