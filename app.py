@@ -1,3 +1,4 @@
+
 from flask import Flask
 
 app = Flask(__name__)
@@ -9,11 +10,10 @@ log.setLevel(logging.ERROR)
 
 @app.route("/")
 def home():
-    return "<h1>HELLO PYTHON</h1>"
-    <h1> 1.0.0 </h1>
+    return """
+    <h1>HELLO PYTHON</h1>
+    <h1>1.0.0</h1>
+    """
 
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=5000)
-
-
-# nohup python3 app.py >/dev/null 2>&1 &
+    app.run(host="0.0.0.0", port=5001)
